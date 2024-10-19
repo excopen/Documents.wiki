@@ -161,3 +161,11 @@ _Основные команды сборки_
 _Описание процесса непрерывной интеграции и развертывания_
 
 # Справочная информация
+
+[FSD](https://feature-sliced.design/ru/docs)
+
+[MobX](https://mobx.js.org/README.html)
+
+[Tailwind CSS](https://tailwindcss.ru/docs/installation/)
+
+[Shadcn UI](https://ui.shadcn.com/)
