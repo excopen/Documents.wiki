@@ -140,7 +140,21 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 
 # Маршрутизация
 
-_Описание основных страниц в виде списка и их назначение_
+В приложение будут разработаны маршруты пользователей Client и Contributor.
+
+## Схемы маршрутов
+
+### Client
+
+![client-route](https://github.com/user-attachments/assets/5d582d28-b547-4349-be4d-1eccfcaf38bb)
+
+### Contributor
+
+![contributor-route](https://github.com/user-attachments/assets/3a4f0fc2-53df-4176-83ee-a8b75ba7312a)
+
+## Структура маршрутов в коде
+
+_Код из директории routes_
 
 _Код с описанием маршрутов и их вызовом в App.tsx_
 
