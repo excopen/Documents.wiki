@@ -104,6 +104,18 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | AgregatorHeader | Header страницы Agregator   |  -    | **FilterTourListByType**   | **Location**        | UI                            |
 | TourList | Виджет для отображения списка экскурсий   |  **TourCard**  | -    | -         | UI                            |
 | TourCard | Карточка экскурсии   |  -    | **AddToFavourite**, **OpenTourCard**   | **Tour**    | UI                            |
+| TourPageHeader | Header страницы экскурсии |  -    | **AddToFavourite**, **ContactButton**   | **Tour**    | UI                            |
+| TourPageSlider | Слайдер фото страницы экскурсии |  -    | - | **Tour**    | UI                            |
+| TourCardSlider | Слайдер фото карточки экскурсии |  -    | - | **Tour**    | UI                            |
+| TourDescription | Полное описание экскурсии |  -    | - | **Tour**    | UI                            |
+| TourPageSidebar | Sidebar страницы экскурсии |  -    | **BookingTourButton** | -  | UI                            |
+| ContributorInfoButton | Виджет отображающий контрибьютера экскурсии |  -    | **ToContributorPage** | **Contributor**    | UI                            |
+| ContributorInfoWidget | Виджет отображающий контрибьютера экскурсии с более полной информацией |  -    | **ToContributorPage** | **Contributor**    | UI                            |
+| TourContactWidget | Виджет отображающий контакты экскурсии |  -    | **ContactButton** | **Tour**    | UI                            |
+| FeedbackTourWidget | Виджет отображающий  оценки экскурсии |  -    | - | **Tour**    | UI                            |
+| OnboardingScreen | Виджет отображающий первый экран при входе в приложение |  -    | - | -   | UI                            |
+| OnboardingRecsWidgets | Виджет отображающий список тегов для составления рекомендаций |  **TagsList**    | **AddTagsButton** | -   | UI                            |
+| TagsList | Виджет отображающий список тегов |  -    | - | **Tags**   | UI                            |
 
 ### Features
 
@@ -121,6 +133,10 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | FilterTourListByType | Фильтрация списка экскурсий по критерию | **UI**, **Model**, **API** |
 | AddToFavourite | Добавить экскурсию в избранное | **UI**, **Model**, **API** |
 | OpenTourCard | Перейти на страницу экскурсии | **UI**, **Model**, **API** |
+| ContactButton | Связаться с контрибьютером | **UI**, **Model** |
+| BookingTourButton | Забронировать экскурсию | **UI**, **Model** |
+| ToContributorPage | Перейти на страницу контрибьютера | **UI**, **Model**, **API** |
+| AddTagsButton | Выбрать теги для составления рекомендации | **UI**, **Model**, **API** |
 
 ### Entities
 
@@ -132,6 +148,7 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | Location | Сущность направления (локации) экскурсии | **Model**, **API** |
 | Tour | Сущность экскурсии | **Model**, **API** |
 | Contributor | Сущность контрибьютера | **Model**, **API** |
+| Tags | Тег экскурсии | **Model**, **API** |
 
 ### Shared
 
