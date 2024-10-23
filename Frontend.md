@@ -86,7 +86,7 @@ _Проблема: в приложении многовато получаетс
 | SerachTourBar    | Виджет осуществляющий сценарий выбора критериев для экскурсии   |  -   | **SearchByLocationInput**, **SearchByPartisapentDropdown**, **SearchByCityLocationButton**, **SerachByDate**,  **SearchByMap**, **SearchTourButton**              | -         | UI                            |
 | Footer    | Footer приложения   |  -    | -    | -         | UI                            |
 | LocationList    | Виджет для отображения списка направлений экскурсий   |  **LocationCard**    | -    | -         | UI                            |
-| LocationCard    | Карточка одного направления экскурсии   |  -    | **SearchByLocationCard**  | **Location**        | UI                            |
+| LocationCard    | Карточка одного направления экскурсии   |  -    | - | **Location**        | UI                            |
 | ToFavouriteButton    | Кнопка для перехода в избранное  |  -    | -    | -         | UI                            |
 | SerachTourSideBar    | Виджет осуществляющий сценарий выбора критериев для экскурсии в форме sidebar   |  -   | **SearchByLocationInput**, **SearchByPartisapentDropdown**, **SearchByCityLocationButton**, **SerachByDate**, **SearchTourButton**              | -         | UI                    |
 | AgregatorHeader | Header страницы Agregator   |  -    | **FilterTourListByType**   | **Location**        | UI                            |
@@ -117,7 +117,6 @@ _Проблема: в приложении многовато получаетс
 | SearchByMap | Поиск экскурсий, исходя из типа маршрута | **UI**, **Model** |
 | SearchByDate | Поиск экскурсий, исходя из даты проведения | **UI**, **Model**, **API** |
 | SearchTourButton | Кнопка при нажатии на которую осуществляется поиск экскурсий | **UI**, **Model**, **API** |
-| SearchByLocationCard | Поиск экскурсий исходя из выбранной локации, но в **LocationCard** | **UI**, **Model**, **API** |
 | FilterTourListByType | Фильтрация списка экскурсий по критерию | **UI**, **Model**, **API** |
 | AddToFavourite | Добавить экскурсию в избранное | **UI**, **Model**, **API** |
 | OpenTourCard | Перейти на страницу экскурсии | **UI**, **Model**, **API** |
