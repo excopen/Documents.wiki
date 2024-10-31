@@ -18,7 +18,7 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | Tailwind CSS | Фреймворк для стилизации |
 | Shadcn UI | Фреймворк для разработки UI-компонентов |
 | Axios | Работа с сетевыми запросами |
-| ReactQuery | Работа с сетевыми запросами |
+| TanStack Query | Работа с сетевыми запросами |
 | MobX | State manager |
 | Jest | Тестирование |
 | Testing-library | Тестирование |
@@ -276,9 +276,11 @@ _Описание всех тестов и их назначение_
 
 # Справочная информация
 
-[FSD](https://feature-sliced.design/ru/docs)
+[FSD архитектурный подход](https://feature-sliced.design/ru/docs)
 
-[MobX](https://mobx.js.org/README.html)
+[TanStack Query](https://tanstack.com/query/latest/docs/framework/react/overview)
+
+[Маршрутизация React Router Dom](https://reactrouter.com/en/main/router-components/browser-router)
 
 [Tailwind CSS](https://tailwindcss.ru/docs/installation/)
 
