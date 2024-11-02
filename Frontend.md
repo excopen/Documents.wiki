@@ -134,11 +134,11 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 
 ### Client
 
-![client-route](https://github.com/user-attachments/assets/5d582d28-b547-4349-be4d-1eccfcaf38bb)
+![client-route](https://github.com/user-attachments/assets/1865004c-f4bf-4ca4-b234-5781b6190105)
 
 ### Contributor
 
-![contributor-route](https://github.com/user-attachments/assets/3a4f0fc2-53df-4176-83ee-a8b75ba7312a)
+![contributor-route](https://github.com/user-attachments/assets/53046985-eab0-4085-a09c-dd7b081c802c)
 
 ## Структура маршрутов в коде
 
