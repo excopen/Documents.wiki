@@ -19,7 +19,6 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | Shadcn UI | Фреймворк для разработки UI-компонентов |
 | Axios | Работа с сетевыми запросами |
 | TanStack Query | Работа с сетевыми запросами |
-| MobX | State manager |
 | Jest | Тестирование |
 | Testing-library | Тестирование |
 | Vite | Сборка проекта |
@@ -27,8 +26,64 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 
 # Установка и настройка проекта
 
-* _системные требования_
-* _npm команды для установки всех зависимостей_
+## Установленные пакеты и их версии
+
+```json
+{
+  "name": "client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@radix-ui/react-dropdown-menu": "^2.1.2",
+    "@radix-ui/react-icons": "^1.3.0",
+    "@radix-ui/react-select": "^2.1.2",
+    "@radix-ui/react-slot": "^1.1.0",
+    "@radix-ui/react-switch": "^1.1.1",
+    "@react-buddy/ide-toolbox": "^2.4.0",
+    "@tanstack/react-query": "^5.59.16",
+    "@types/react-router-dom": "^5.3.3",
+    "axios": "^1.7.7",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-day-picker": "^8.10.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0",
+    "tailwind-merge": "^2.5.4",
+    "tailwindcss-animate": "^1.0.7",
+    "usehooks-ts": "^3.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "@types/node": "^22.8.4",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.13.0",
+    "eslint-import-resolver-typescript": "^3.6.3",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.13",
+    "globals": "^15.11.0",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.10.0",
+    "vite": "^5.4.9",
+    "vite-plugin-svgr": "^4.3.0"
+  }
+}
+```
 
 # Архитектура
 
@@ -41,15 +96,6 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 Все дизайны страниц представлены в файле дизайна проекта в странице [Workflow](https://www.figma.com/design/fbTLzb9dEtq5znp1ZJ7Yi9/Design?node-id=2-5&t=rFa2ZZODsuWIulgb-1) .
 
 Структура страниц в виде блок-схем: [Структура страниц](https://miro.com/welcomeonboard/djdrUkdPQ0tKWHlRWEhpVVNmNFBSQzNIRnlRUFYxcFhoWU1hZzZTRUZPbEFXSzc1N2h5c2V2NU44ZTdHZ3pocHwzNDU4NzY0NjAzOTc1Njg0NDYxfDI=?share_link_id=250246301666)
-
-### Правила
-
-* В слое Shared используем только сегменты UI (UI-kit приложения), API (пере используемые участки кода для работы с сетевыми запросами), Utils (вспомогательные функции, классы и тд.) и Hooks (пере используемые хуки в приложении)
-* В слое Pages используем только сегмент UI
-* В слое Widgets используем только сегмент UI
-* В слое App настраиваем провайдеры, маршрутизацию
-* Для экспортирования каждом слайсе создаем index.ts
-* Если компонент присутствует в дизайне, но не указан в таблице Widget, считаем его UI-компонентом
 
 ### App
 
@@ -64,12 +110,11 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | OnboardingPage   | Начальная страница, выбор тегов для составления рекомендаций   | **UI**  | |
 | HomePage | Главная страница приложения   | **UI**  |              |
 | LocationsPage | Страница со списком всех направлений экскурсий   | **UI**  |   Страница не готова           |
-| AgregatorPage | Страница где представлены список экскурсий и панели для их фильтрации   | **UI**  |           |
+| ToursPage | Страница где представлены список экскурсий и панели для их фильтрации   | **UI**  |           |
 | TourPage | Страница карточки экскурсии   | **UI**  |          |
 | CreateTourPage | Страница для создания карточки экскурсии   | **UI**  |    Страница не готова      |
 | ProfilePage | Страница для просмотра данных профиля   | **UI**  |    Страница не готова      |
 | ContributorInfoPage | Страница с информацией контрибьютера отдельной карточки экскурсии   | **UI**  |    Страница не готова      |
-| SettingsPage | Страница с настройками   | **UI**  |    Страница не готова      |
 | FavouritesPage | Страница с избранным   | **UI**  |    Страница не готова      |
 
 ### Widgets
@@ -81,7 +126,7 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | Название слайса     | Описание                                | Widgets                      | Features                      | Entities                    | Сегменты                       |
 |-------------------|-------------------------------------------|------------------------------|-------------------------------|-----------------------------|--------------------------------|
 | Header    | Header приложения   |  -   | **SearchTour**   | -         | UI |
-| BreadCrombLinks    | "Хлебные крошки" для навигации по приложению   |  -    | -             | **BreadCrombs**  | UI   |
+| BreadCrombs    | "Хлебные крошки" для навигации по приложению   |  -    | -             | **BreadCrombs**  | UI   |
 | SerachTourBar    | Виджет осуществляющий сценарий выбора критериев для экскурсии   |  -   |  **SearchTour**   | - | UI  |
 | Footer    | Footer приложения   |  -    | -    | -         | UI |
 | LocationList    | Виджет для отображения списка направлений экскурсий   |  **LocationCard**    | -    | - | UI |
@@ -120,7 +165,6 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 | Tour | Сущность экскурсии | **Model**, **API** |
 | Contributor | Сущность контрибьютера | **Model**, **API** |
 | Tags | Тег экскурсии | **Model**, **API** |
-| Filters | Сущность фильтров экскурсии | **Model**, **API** |
 
 ### Shared
 
@@ -142,40 +186,64 @@ _Курсивным шрифтов я пишу то, что собираюсь �
 
 ## Структура маршрутов в коде
 
-Маршруты в приложении будут описаны в файле routes.ts и развернуты в компоненте App.tsx . Каждый маршрут будет реализовывать интерфейс Route (все типы для маршрутов будут описаны в файле types.ts). Стоит отметить, что роль пользователя будет храниться в контексте приложения.
+Все маршруты в приложении описаны в файле _AppRoutes.tsx_. Публичные маршруты описаны через Route, а приватные с помощью компонента RequireAuth.
 
-### Правила
-
-_Описание правил написания нового кода и поддержки старого_
-
-### Типы маршрутов
+### AppRoutes.tsx
 
 ```typescript
-enum UserRole {
-  Client = "Client",
-  Contributor = "Contributor"
-}
-
-enum RouteType {
-  Public = "public",
-  Privat = "privat"
-}
-
-interface Route {
-  path: string; // Путь маршрута
-  component: React.ComponentType; // Компонент маршрута
-  roles: UserRole[]; // Роли с доступом
-  type: RouteType; // Тип маршрута: публичный или приватный
-}
+export const AppRoutes: FC = () => {
+    return (
+        <Routes>
+            <Route
+                path={`/${RouteNames.ON_BOARDING}`}
+                element={
+                    <RequireAuth role={UserRole.client}>
+                        <OnBoardingPage/>
+                    </RequireAuth>
+                }
+            />
+            <Route path={"/"} element={<Layout/>}>
+                <Route path={RouteNames.MAIN} element={<HomePage/>}/>
+                <Route path={RouteNames.LOCATIONS} element={<LocationsPage/>}/>
+                <Route path={RouteNames.TOURS} element={<ToursPage/>}/>
+                <Route path={`${RouteNames.TOUR}/:id`} element={<TourPage/>}/>
+                <Route path={`${RouteNames.CONTRIBUTOR}/:id`} element={<ContributorInfoPage/>}/>
+                <Route path={RouteNames.PROFILE} element={<ProfilePage/>}/>
+                <Route path={RouteNames.FAVOURITES} element={<FavouritesPage/>}/>
+                <Route
+                    path={RouteNames.CREATE}
+                    element={
+                        <RequireAuth role={UserRole.contributor}>
+                            <CreateTourPage/>
+                        </RequireAuth>
+                    }
+                />
+            </Route>
+        </Routes>
+    );
+};
 ```
 
-### Описание маршрутов
+### RequireAuth.tsx
 
-_routes.ts_
+```typescript
+type RequireAuthProps = {
+    children: React.ReactNode;
+    role?: UserRole
+}
 
-### Развертывание маршрутов
+export const RequireAuth: FC<RequireAuthProps> = (props) => {
 
-_App.tsx_
+    const {isAuth, role} = useAuthContext();
+
+    if (!isAuth || (props.role !== null && props.role !== role)) {
+        return <Navigate to={"/main"}/>
+    }
+
+    return props.children;
+
+};
+```
 
 # Стилизация
 
@@ -201,33 +269,11 @@ _Описание подхода адаптации приложения под 
 
 # State management
 
-В качестве работы с глобальным состоянием будет использоваться React Context и MobX. Для работы с локальным состоянием - объект State.
+В качестве работы с глобальным состоянием будет использоваться React Context. Для работы с локальным состоянием - объект State.
 
 ## Глобальный state
 
-### Правила
-
-_Описание правил написания нового кода и поддержки старого_
-
-### Схема
-
-_Схема с изображением в каких компонентах требуется использовать контекст реакта и наблюдаемые классы MobX._
-
-### Контекст
-
-Первостепенно контекст будет использоваться для хранения типа пользователя при работе с маршрутизацией.
-
-_Описание настройки в коде контекста_
-
 ## Локальный state
-
-### Правила
-
-_Описание правил написания нового кода и поддержки старого_
-
-### Локальный объект State
-
-_Примеры использования локального стейта?_ 
 
 # API и работа с сетевыми запросами
 
