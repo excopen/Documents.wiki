@@ -322,21 +322,42 @@ UI-компоненты приложения находятся в директ�
 
 ## Axios
 
-Настройка API клиента для обработки запросов
+Настройка API клиента для обработки запросов:
 
-### Правила
+```typescript
+export const apiClient = axios.create({
+    baseURL: "http://excopent.ru/api",
+    timeout: 5000,
+    headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json'
+    }
+})
+```
 
-_Описание правил написания нового кода и поддержки старого_
+Функция для получения данных с сервера:
 
-_Описание всех http запросов, которые будут использоваться в рамках проекта_
+```typescript
+export const fetchData = async <T>(entity: string): Promise<T[]> => {
+    try {
+        const response = await apiClient.get<T[]>(`${entity}`);
+        return response.data;
+    } catch (e) {
+        if (axios.isAxiosError(e)) {
+            throw new ApiException<T>(
+                e.message,
+                e.response?.status,
+                e.response?.data
+            );
+        }
+        throw e
+    }
+}
+```
 
 ## React Query
 
-### Правила
-
-_Описание правил написания нового кода и поддержки старого_
-
-_Структура обработки query запросов и mutation в коде_
+## Типы запросов
 
 # Тестирование
 
