@@ -463,9 +463,9 @@ export const fetchData = async <T>(entity: string): Promise<T[]> => {
 |-----------------------------|----------|----------------------------------------------------------------|---------------------------------------------|
 | createReview | `POST`    | Добавить отзыв об экскурсии | `review` (IReview) - тип сущности Отзыв |
 | getReview | `GET`    | Получить отзыв об экскурсии | `id` (number) - id отзыва |
-| getReviews | `GET`    | Получить список отзывов об экскурсии | `tourId` (number) - id экскурсии |
-| getReviewsByUser | `GET`    | Получить список отзывов пользователя | `userId` (number) - id пользователя |
-| updateReview | `PUT`    | Изменить отзыв об экскурсии | `id` (number) - id отзыва, `review` (IReview) - тип сущности Отзыв |
+| getReviewsByTourId | `GET`    | Получить список отзывов об экскурсии | `tourId` (number) - id экскурсии |
+| getReviewsByUserId | `GET`    | Получить список отзывов пользователя | `userId` (number) - id пользователя |
+| updateReview | `PUT`    | Изменить отзыв об экскурсии | `review` (IReview) - тип сущности Отзыв |
 | deleteReview | `DELETE`    | Удалить отзыв об экскурсии | `id` (number) - id отзыва |
 
 # Тестирование
